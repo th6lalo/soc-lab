@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+
+# Secrets — never commit Wazuh install artifacts, certificates or passwords
+*.pem
+*.key
+*.tar
+wazuh-install-files*/
+wazuh-passwords.txt
+*.env
+secrets*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
