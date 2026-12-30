@@ -2,7 +2,7 @@
 
 - **ID:** INC-001
 - **Data / czas wykrycia:** 2026-08-14 17:03 UTC
-- **Analityk:** <uzupełnij: imię i nazwisko>
+- **Analityk:** Jan Puławski
 - **Poziom (severity):** Medium
 - **Status:** Closed (symulacja w labie)
 
@@ -11,7 +11,8 @@
 14 sierpnia 2026 na hoście `wazuh-server` wykryto serię nieudanych logowań SSH na
 nieistniejące konto `hacker`, pochodzących z jednego adresu źródłowego. Wazuh
 sklasyfikował tę aktywność jako próbę brute-force (zgadywania hasła). Atak był nieudany —
-konto nie istnieje, więc dostępu nie uzyskano.
+konto nie istnieje, więc dostępu nie uzyskano. Była to symulacja w labie: błędne hasła
+wpisywano ręcznie, bez narzędzi automatyzujących.
 
 ## 2. Wykrycie
 
@@ -53,8 +54,9 @@ Chronologia:
    **wzorca brute-force** (level 10) jest tu kluczowe: system sam podniósł wagę zdarzenia,
    bo rozpoznał *próbę ataku*, a nie pojedynczą pomyłkę.
 
-Tempo (kilka prób w ciągu kilkunastu sekund), powtarzalność i nieistniejący login to
-sygnatury zautomatyzowanego zgadywania haseł.
+Powtarzające się porażki z jednego adresu w krótkim czasie i nieistniejący login pasują do
+wzorca zgadywania haseł. W tej symulacji próby wykonano **ręcznie** (`ssh` i kilka błędnych
+haseł z rzędu), więc skala i tempo są dużo mniejsze niż w ataku prowadzonym narzędziem.
 
 ## 4. Ocena skutku (impact)
 

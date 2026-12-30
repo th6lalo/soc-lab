@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 #
 # simulate-ssh-bruteforce.sh
-# Simulate an SSH brute-force attack to test the lab's Wazuh detection (INC-001).
+# Simulate an SSH brute-force attack to test the lab's Wazuh detection.
+# (The attempts in INC-001 were typed manually; this script automates the same test.)
 #
 # !!! Use ONLY against machines you own, in a controlled lab. !!!
 #

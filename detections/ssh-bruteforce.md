@@ -5,9 +5,9 @@ How the lab detects SSH password-guessing / brute-force attacks.
 ## Attack
 
 Repeated SSH authentication attempts against a host — typically automated, guessing
-usernames and/or passwords. Simulated here with
-[`scripts/simulate-ssh-bruteforce.sh`](../scripts/simulate-ssh-bruteforce.sh) (or manually:
-`ssh hacker@localhost` with wrong passwords, repeated).
+usernames and/or passwords. In INC-001 it was simulated manually: `ssh hacker@localhost` with
+wrong passwords, repeated. The same test can be scripted with
+[`scripts/simulate-ssh-bruteforce.sh`](../scripts/simulate-ssh-bruteforce.sh).
 
 ## Detection logic
 
