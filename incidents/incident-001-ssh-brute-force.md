@@ -91,8 +91,3 @@ W realnym incydencie właściwa reakcja obejmowałaby:
 
 - **Taktyka:** Credential Access (TA0006)
 - **Technika:** `T1110 — Brute Force`, podtechnika `T1110.001 — Password Guessing`
-
-## 8. Dowód wizualny
-
-> 📸 Screenshot z Wazuh dashboard (Threat Hunting — „authentication failure" + mapowanie
-> MITRE: Password Guessing / SSH / Brute Force) do dodania w `docs/img/`.
